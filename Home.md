@@ -8,9 +8,11 @@ example json file
   "presets": [
     {
       "name": "Performance Mode",
+      "description": "Optimize performance for different hardware tiers",
       "options": [
         {
           "name": "Low Graphics",
+          "description": "Disables shaders, max performance",
           "imagePath": "GraphicsShowcase.png",
           "enableMods": [],
           "disableMods": [
@@ -21,11 +23,16 @@ example json file
           "gameSettings": {
             "renderDistance": "8",
             "entityShadows": "false",
-            "particles": "MINIMAL"
-          }
+            "gamma": "1.0"
+          },
+          "enableResourcePacks": [],
+          "disableResourcePacks": [],
+          "enableDataPacks": [],
+          "disableDataPacks": []
         },
         {
           "name": "Medium Graphics",
+          "description": "Balanced performance and visuals",
           "enableMods": [
             "Shadermod",
             "GraphicsMod"
@@ -34,16 +41,23 @@ example json file
           "modConfigs": {},
           "gameSettings": {
             "renderDistance": "12",
-            "particles": "DECREASED"
-          }
+            "entityShadows": "true",
+            "gamma": "0.5"
+          },
+          "enableResourcePacks": [],
+          "disableResourcePacks": [],
+          "enableDataPacks": [],
+          "disableDataPacks": []
         }
       ]
     },
     {
       "name": "Game Modes",
+      "description": "Switch between creative building and hardcore survival",
       "options": [
         {
           "name": "Creative Mode",
+          "description": "Building tools enabled, survival mechanics disabled",
           "enableMods": [
             "worldedit",
             "buildingtools"
@@ -53,10 +67,15 @@ example json file
             "hardcoremode"
           ],
           "modConfigs": {},
-          "gameSettings": {}
+          "gameSettings": {},
+          "enableResourcePacks": [],
+          "disableResourcePacks": [],
+          "enableDataPacks": [],
+          "disableDataPacks": []
         },
         {
           "name": "Hardcore Survival",
+          "description": "Full survival experience with difficulty mods",
           "enableMods": [
             "hungeroverhaul",
             "hardcoremode",
@@ -67,8 +86,12 @@ example json file
           ],
           "modConfigs": {},
           "gameSettings": {
-            "difficulty": "HARD"
-          }
+            "fullscreen": "true"
+          },
+          "enableResourcePacks": [],
+          "disableResourcePacks": [],
+          "enableDataPacks": [],
+          "disableDataPacks": []
         }
       ]
     }
